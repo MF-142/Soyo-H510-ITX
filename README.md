@@ -14,9 +14,9 @@ Soyo H510 ITX V1.6 Official BIOS Archive 🗄️
 | :--- | :--- |
 | 适用型号 | Soyo H510 ITX  |
 | BIOS 版本 | `H510ITX_V1.6_`  |
-| 发布日期 | YYYY-MM-DD (以固件内嵌日期为准) |
-| 芯片组 ME | Intel ME 14.x / 15.x (请通过 FITC 工具确认) |
-| 文件大小 | XX MB |
+| 发布日期 | 2023-6-21  |
+| 芯片组  | Intel H510 |
+| 文件大小 | 10.0 MB (10,566,944 bit) |
 | SHA-256 | `---` |
 | MD5 | `---` |
 
